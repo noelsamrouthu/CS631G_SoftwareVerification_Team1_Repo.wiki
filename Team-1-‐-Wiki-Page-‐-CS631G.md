@@ -31,6 +31,7 @@ Xero is a popular cloud-based accounting software designed for small and medium-
   </tr>
 </table>
 
+***
 ## Instructor
 <table style="width:100%; height: 100vh;" border="0" cellspacing="0" cellpadding="0">
   <tr style="vertical-align: middle;">
@@ -54,44 +55,3 @@ Yuri Chernak, Ph.D, is the president and principal consultant of Valley Forge Co
 <img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/FDD.jpg" title="Team 1 Testing's Scope" alt="AWS" width="1100" height="540"/>
 
 An overview of how you are going to implement this project goes here
-
-***
-
-### Languages and Tools
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
-
-For icons please refer - https://devicon.dev
-
-***
-
-
-## CS691 - Spring 2024 Deliverables
-
-
-### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-
-
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Deliverable 1 Completed Tasks]()
-
-### Team Working Agreement
-
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
-
-
-***
-
-
-## Additional Project Artifacts
-
-### Product Personas
-[Persona 1]()
-<br/>
-[Persona 2]()
-<br/>
-[Persona 3]()
