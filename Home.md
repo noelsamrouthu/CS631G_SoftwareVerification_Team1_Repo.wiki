@@ -17,11 +17,20 @@ Xero is a popular cloud-based accounting software designed for small and medium-
     <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />Naga Bavana Kolasani<br/>(<a href="mailto:student pace email id">nk15268n@pace.edu</a>)<br/>QA Analyst</td>
   </tr>
   <tr>
- <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />Meghana Gudipati<br/>(<a href="mailto:student pace email id">mg23488n@pace.edu</a>)<br/>Business Analyst</td>
+    <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />Meghana Gudipati<br/>(<a href="mailto:student pace email id">mg23488n@pace.edu</a>)<br/>Business Analyst</td>
     <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />Yash Vora<br/>(<a href="mailto:student pace email id">yv56429n@pace.edu</a>)<br/>Software Tester</td>
     <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />Hanith Atluri<br/>(<a href="mailto:student pace email id">ha71689n@pace.edu</a>)<br/>Software Tester</td>
   </tr>
+  <tr>
+    <td colspan="4" align="center" valign="center">
+      <img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />
+      Jingsi Hu<br />
+      (<a href="mailto:student pace email id">jh42221n@pace.edu</a>)<br />
+      Software Tester
+    </td>
+  </tr>
 </table>
+
 
 ***
 
