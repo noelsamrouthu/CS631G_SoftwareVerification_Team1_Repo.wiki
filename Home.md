@@ -34,8 +34,9 @@ Xero is a popular cloud-based accounting software designed for small and medium-
 
 ***
 
-## Project Design
+## Testing Scope of the Project
 
+<img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/FDD.jpg" title="Team 1 Testing's Scope" alt="AWS" width="1100" height="540"/>
 
 An overview of how you are going to implement this project goes here
 
