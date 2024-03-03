@@ -31,7 +31,22 @@ Xero is a popular cloud-based accounting software designed for small and medium-
   </tr>
 </table>
 
+## Instructor
+<table style="width:100%; height: 100vh;" border="0" cellspacing="0" cellpadding="0">
+  <tr style="vertical-align: middle;">
+    <td colspan="4" align="center">
+      <img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/yuri.jpeg" width="250"><br />
+      Prof Yuri Chernak<br />
+      (<a href="mailto:student pace email id">ychernak@pace.edu</a>)<br />
+      Instructor
+    </td>
+  </tr>
+</table>
 
+
+
+### About Professor - 
+Yuri Chernak, Ph.D, is the president and principal consultant of Valley Forge Consulting, Inc. Yuri has worked for a number of major financial firms in New York, leading QA governance committees in IT and helping clients improve their software requirements and software testing practices. Yuri is a pioneer in implementing a new discipline—aspect-oriented requirements engineering—for financial applications on Wall Street. He is a member of the IEEE Computer Society, has been a speaker at several international conferences in the US and Canada, and has published papers in the IEEE publications and other professional journals.
 ***
 
 ## Testing Scope of the Project
