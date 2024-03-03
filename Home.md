@@ -1,4 +1,4 @@
-#XERO - Team 1
+# XERO - Team 1
 
 ***
 
@@ -12,7 +12,7 @@ Xero is a popular cloud-based accounting software designed for small and medium-
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/NoelPortrait.jpg" width="250"><br />Noel Sam Routhu<br/>(<a href="mailto:student pace email id">nr66642n@pace.edu</a>)<br/>QA Manager</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
