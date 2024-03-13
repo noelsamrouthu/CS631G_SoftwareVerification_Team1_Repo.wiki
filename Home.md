@@ -23,7 +23,7 @@ Xero is a popular cloud-based accounting software designed for small and medium-
   </tr>
   <tr>
     <td colspan="4" align="center" valign="center">
-      <img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />
+      <img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/Grace1.jpg" width="250"><br />
       Jingsi Hu<br />
       (<a href="mailto:student pace email id">jh42221n@pace.edu</a>)<br />
       Software Tester
