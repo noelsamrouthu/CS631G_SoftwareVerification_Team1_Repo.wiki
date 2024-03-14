@@ -58,4 +58,4 @@ Yuri Chernak, Ph.D, is the president and principal consultant of Valley Forge Co
 
 ## JIRA Project Link
 
-(<a href="https://team.atlassian.com/project/CS631G-Team1">CS691</a>)
+(<a href="https://team.atlassian.com/project/CS691G2-11">CS631G - Team1</a>)
