@@ -14,7 +14,7 @@ Xero is a popular cloud-based accounting software designed for small and medium-
   <tr>
     <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/NoelPortrait.jpg" width="250"><br />Noel Sam Routhu<br/>(<a href="mailto:student pace email id">nr66642n@pace.edu</a>)<br/>QA Manager</td>
     <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/1580327712789.jpg" width="250"><br />Matt Borowski<br/>(<a href="mailto:student pace email id">mb26703p@pace.edu</a>)<br/>QA Analyst</td>
-    <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />Naga Bavana Kolasani<br/>(<a href="mailto:student pace email id">nk15268n@pace.edu</a>)<br/>QA Analyst</td>
+    <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/Naga%20Bavana%20Kolasani.jpg" width="250"><br />Naga Bavana Kolasani<br/>(<a href="mailto:student pace email id">nk15268n@pace.edu</a>)<br/>QA Analyst</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/noelsamrouthu/CS631G_SoftwareVerification_Team1_Repo/blob/main/WikiPagefiles/Portraits/icon.png" width="250"><br />Meghana Gudipati<br/>(<a href="mailto:student pace email id">mg23488n@pace.edu</a>)<br/>Business Analyst</td>
